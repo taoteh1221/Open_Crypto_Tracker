@@ -66,6 +66,8 @@
 	    <fieldset class='subsection_fieldset'><legend class='subsection_legend'> <strong>Other Stats</strong> </legend>
 	    <ul>
 	        
+	        <li class='links_list'><a href='https://www.bitpont.com/earn/explore/' target='_blank' rel='noopener noreferrer'>Bitpont Earn</a> <span class='yellow'>(DeFi yields, incentives and liquidity)</span></li>
+
 	        <li class='links_list'><a href='https://chainspect.app' target='_blank'>ChainSpect</a></li>
 	        
 	        <li class='links_list'><a href='https://www.coinglass.com/' target='_blank'>CoinGlass</a></li>
